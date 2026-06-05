@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: #fffdf8;
+  --foreground: #203126;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(245, 181, 68, 0.14), transparent 26rem),
+    linear-gradient(180deg, #fffdf8 0%, #f8fbf4 48%, #fffaf1 100%);
+  color: var(--foreground);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC",
+    "Hiragino Sans GB", Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(245, 181, 68, 0.32);
+}
+
+.fruit-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.fruit-sheen::before {
+  content: "";
+  position: absolute;
+  inset: -40% 10% auto auto;
+  width: 12rem;
+  height: 12rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  filter: blur(2px);
+}
+
+.field {
+  width: 100%;
+  border: 1px solid rgba(47, 125, 79, 0.18);
+  background: rgba(255, 255, 255, 0.86);
+  border-radius: 8px;
+  padding: 0.8rem 0.9rem;
+  color: #203126;
+  outline: none;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background 160ms ease;
+}
+
+.field:focus {
+  border-color: rgba(47, 125, 79, 0.68);
+  box-shadow: 0 0 0 4px rgba(47, 125, 79, 0.1);
+  background: #ffffff;
+}
